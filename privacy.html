@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OwnUp — Privacy Policy</title>
+<style>
+  :root { --bg:#FAF3EC; --card:#fff; --primary:#F0885A; --text:#2B2622; --muted:#8A8078; --border:#EFE7DE; --crisis:#E5484D; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         background:var(--bg); color:var(--text); padding:24px; display:flex; justify-content:center; }
+  .card { background:var(--card); border-radius:20px; padding:36px 32px; max-width:640px; width:100%;
+          box-shadow:0 4px 20px rgba(0,0,0,0.06); }
+  h1 { font-size:26px; font-weight:800; margin:0 0 4px; color:var(--primary); }
+  .updated { font-size:13px; color:var(--muted); margin:0 0 28px; }
+  h2 { font-size:17px; font-weight:800; margin:28px 0 10px; color:var(--text); }
+  p, li { font-size:15px; line-height:1.6; color:var(--text); margin:0 0 12px; }
+  ul { margin:0 0 12px; padding-left:20px; }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:var(--primary); font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .callout { background:var(--bg); border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin:20px 0; }
+  .crisis { color:var(--crisis); font-weight:700; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>OwnUp Privacy Policy</h1>
+  <p class="updated">Last updated July 19, 2026</p>
+
+  <p>
+    OwnUp helps teens learn to understand and communicate about their own health — it's not a
+    medical record system or a doctor, and this page explains what information the app collects,
+    how it's used, and how you can delete it at any time.
+  </p>
+
+  <h2>What we collect</h2>
+  <p>When you create an account and use OwnUp, we store:</p>
+  <ul>
+    <li>Your account info (email, display name)</li>
+    <li>Health basics you choose to enter: allergies, medications, diagnoses, blood type,
+      emergency contact, and — if you fill them in — immunizations, family history, procedures,
+      and specialists</li>
+    <li>Appointment-prep conversations with the AI Coach, and the readiness summaries it generates
+      from them</li>
+    <li>Basic usage info (like XP and streaks) so the app can track your progress</li>
+  </ul>
+  <p class="muted">We never collect insurance information, and we never ask for more than what a
+    feature actually needs.</p>
+
+  <h2>How it's stored</h2>
+  <p>
+    Your data lives in a private database (Supabase) protected by row-level security — meaning the
+    system itself only ever lets your account read or write your own rows. It's encrypted in
+    transit and at rest. No one browses user health data as a matter of course; it exists so the
+    app can show it back to you.
+  </p>
+
+  <h2>The AI Coach and other AI features</h2>
+  <p>
+    OwnUp's AI features — the Appointment Coach, badge quizzes, and the allergy-card translator —
+    are powered by Claude, an AI model made by Anthropic. When you use these features, the relevant
+    text you've entered (like your listed allergies, or what you type to the coach) is sent to
+    Anthropic's API to generate a response, and nothing else.
+  </p>
+  <div class="callout">
+    <p style="margin:0;">
+      The AI Coach <strong>never diagnoses, treats, doses, or interprets your symptoms clinically.</strong>
+      It helps you organize your thoughts and prepare questions — always talk to a real doctor,
+      nurse, or trusted adult about actual health decisions.
+    </p>
+  </div>
+  <p>
+    If something you describe sounds urgent or crisis-related, the app stops coaching and shows you
+    real crisis resources (<span class="crisis">988 Suicide &amp; Crisis Lifeline, Crisis Text
+    Line, 911</span>) instead of continuing the conversation. This is handled automatically by the
+    app — it is not monitored by a person in real time, so if you're in immediate danger, always
+    contact emergency services directly.
+  </p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't sell your data, to anyone, ever</li>
+    <li>We don't show ads</li>
+    <li>We don't use third-party analytics or advertising SDKs — the only outside services involved
+      are Supabase (to store your data) and Anthropic (to power the AI features), both under
+      standard data-processing terms</li>
+    <li>We never send your health content to analytics — only anonymous event names and counts
+      (like "opened the app"), never what you actually entered</li>
+  </ul>
+
+  <h2>Your data, your control</h2>
+  <p>
+    You can edit or delete any individual piece of health info at any time in the Health tab. You
+    can permanently delete your entire account and all associated data in one tap from
+    Profile → Delete account — this is immediate and irreversible, and removes everything: your
+    profile, health records, visit history, and login.
+  </p>
+
+  <h2>Who this is for</h2>
+  <p>
+    OwnUp is intended for teens 13 and older. It is not directed at children under 13, and we don't
+    knowingly collect information from anyone under 13.
+  </p>
+
+  <h2>Questions</h2>
+  <p>
+    For privacy questions, or to request your data be deleted, contact
+    <a href="mailto:ownuphealth@gmail.com">ownuphealth@gmail.com</a>.
+  </p>
+</div>
+</body>
+</html>
